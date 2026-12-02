@@ -1,9 +1,9 @@
 {
-  "version": "v2.5-OTA",
-  "filename": "motev_v2.5_layouts_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.5_layouts_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.5_layouts_ota.bin",
-  "size": 1531120,
-  "notes_id": "3 Pilihan Gaya Tampilan Layar (Classic 4-Card, Racing F1/Superbike, Cyber HUD Minimalist) mendukung Dark/Light/Auto + Cloud OTA",
-  "notes_en": "3 Display Screen Styles (Classic 4-Card, Racing F1/Superbike, Cyber HUD Minimalist) with Dark/Light/Auto + Cloud OTA"
+  "version": "v2.6-OTA",
+  "filename": "motev_v2.6_fix_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.6_fix_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.6_fix_ota.bin",
+  "size": 1531056,
+  "notes_id": "Perbaikan total sprite ghosting (fillSprite), rapikan jarak 71.2V & ikon baterai Cyber HUD, dan parser versi 3-digit",
+  "notes_en": "Fixed sprite frame overlap (fillSprite), refined Cyber HUD voltage & battery pill spacing, and 3-part semver parser"
 }
