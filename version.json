@@ -1,9 +1,9 @@
 {
-  "version": "v2.4-OTA",
-  "filename": "motev_v2.4_cloud_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.4_cloud_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.4_cloud_ota.bin",
-  "size": 1521168,
-  "notes_id": "Cloud Auto-Update langsung dari GitHub via Hotspot/WiFi (AP+STA) + Banner peringatan Captive Portal WebView",
-  "notes_en": "Direct GitHub Cloud Auto-Update via Hotspot/WiFi (AP+STA) + Captive Portal WebView warning banner"
+  "version": "v2.5-OTA",
+  "filename": "motev_v2.5_layouts_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.5_layouts_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.5_layouts_ota.bin",
+  "size": 1531120,
+  "notes_id": "3 Pilihan Gaya Tampilan Layar (Classic 4-Card, Racing F1/Superbike, Cyber HUD Minimalist) mendukung Dark/Light/Auto + Cloud OTA",
+  "notes_en": "3 Display Screen Styles (Classic 4-Card, Racing F1/Superbike, Cyber HUD Minimalist) with Dark/Light/Auto + Cloud OTA"
 }
