@@ -1,9 +1,9 @@
 {
-  "version": "v2.7-OTA",
-  "filename": "motev_v2.7_clock_wifi_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.7_clock_wifi_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.7_clock_wifi_ota.bin",
-  "size": 1531472,
-  "notes_id": "Kunci posisi X jam Racing anti-geser, validasi I2C RTC DS3231, dan Auto-OFF WiFi 2 menit anti auto-reconnect HP",
-  "notes_en": "Fixed Racing clock horizontal jitter, DS3231 I2C read guard, and 2-minute smart WiFi Auto-OFF ignoring background phone auto-join"
+  "version": "v2.8-OTA",
+  "filename": "motev_v2.8_charging_themes_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.8_charging_themes_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.8_charging_themes_ota.bin",
+  "size": 1539056,
+  "notes_id": "3 Pilihan Tema Layar Charging (Classic, Racing F1, Cyber HUD) senada dengan layout berkendara + pilihan terpisah di Web Portal",
+  "notes_en": "3 Charging Screen Themes (Classic, Racing F1, Cyber HUD) matching the cockpit layouts + independent Web Portal selector"
 }
