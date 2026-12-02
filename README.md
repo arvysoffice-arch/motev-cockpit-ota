@@ -2,21 +2,31 @@
 
 Repository rilis resmi biner firmware (`.bin`) untuk **MOTEV FarDriver + Dual JK-BMS Cockpit Display** (ESP32 + ST7789 284×76 + DS3231).
 
-## Latest Version: `v2.3-OTA`
+## Latest Version: `v2.4-OTA`
 - **Direct Firmware Download (`.bin`):**  
-  https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.3_theme_ota.bin
+  https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.4_cloud_ota.bin
 - **Version Manifest:** [`version.json`](version.json)
 
-### Release Notes (`v2.3-OTA`)
-- **Theme Switch (`Dark` / `Light` / `Auto 06:00–18:00`):** Palet siang kontras tinggi agar jelas di bawah terik matahari + otomatis pindah malam ke Dark OLED sesuai jam RTC DS3231.
-- **Bilingual Web Portal & Display (`ID` / `EN`):** Pergantian bahasa Indonesia / Inggris secara langsung.
-- **Dedicated Charging Screen + Anti-Regen 4 Lapis:** Tampilan penuh pengisian daya dengan sisa waktu (`xh xxm`) & estimasi jam penuh berdasarkan kapasitas baterai (Ah).
-- **Dynamic Amperage Ribbon Scale (`100..1500A`):** Rentang skala bar atas bisa diatur dari Web Portal.
-- **Pause / Resume FarDriver Cable (`GPIO 16/17 High-Z`):** Bisa lepas jalur TX/RX dari web agar dongle Bluetooth resmi FarDriver tetap bisa dipakai setting.
-- **Wireless Web OTA (`/api/ota`):** Update firmware nirkabel via WiFi `MOTEV-COCKPIT`.
+### Release Notes (`v2.4-OTA`)
+- **Cloud Auto-Update (`AP + STA`):** Cek update & install otomatis langsung dari GitHub lewat Hotspot HP / WiFi rumah langsung di Web Portal (`🌐 Cek Update Online` → `⬇️ Download & Install Otomatis`).
+- **BLE Memory Guard During HTTPS OTA:** Mematikan sementara stack Bluetooth NimBLE saat download HTTPS TLS agar heap ESP32 longgar & anti-gagal, serta otomatis aktif kembali jika update dibatalkan/gagal.
+- **Captive Portal Warning Banner:** Peringatan otomatis di Web Portal bila halaman terbuka di pop-up `connectivitycheck.gstatic.com`, menyarankan buka **Chrome → `http://192.168.4.1`** untuk upload `.bin` manual.
+- **Semua fitur `v2.3-OTA` tetap termasuk:** Tema Dark/Light/Auto 06:00–18:00, Bilingual ID/EN, Charging Screen + Anti-Regen 4 lapis, Pause Kabel FarDriver, dan Skala Ampere Dinamis.
+
+---
+
+### Previous Version: `v2.3-OTA`
+- `firmware/motev_v2.3_theme_ota.bin`
 
 ## Cara Update Firmware Lewat HP
-1. Download file `.bin` terbaru dari link di atas ke folder Download HP menggunakan paket data / WiFi internet.
-2. Nyalakan kontak motor $\rightarrow$ hubungkan HP ke WiFi **`MOTEV-COCKPIT`**.
+
+### Cara 1 — Cloud Auto-Update (Mulai `v2.4-OTA` ke atas)
+1. Nyalakan kontak motor → hubungkan HP ke WiFi **`MOTEV-COCKPIT`** → buka **`http://192.168.4.1`** di Chrome.
+2. Pada kartu **Update Firmware OTA**, isi **Nama Hotspot / WiFi** + **Password** (misalnya Hotspot HP lain / WiFi rumah).
+3. Ketuk **🌐 Cek Update Online** → jika ada versi baru, ketuk **⬇️ Download & Install Otomatis**. Jangan matikan kontak sampai proses selesai 100% dan layar reboot.
+
+### Cara 2 — Manual Offline (`.bin`)
+1. Download file `.bin` terbaru dari link di atas ke folder Download HP.
+2. Nyalakan kontak motor → hubungkan HP ke WiFi **`MOTEV-COCKPIT`**.
 3. Buka **Google Chrome** di HP lalu ketik `http://192.168.4.1` *(hindari jendela popup login Captive Portal agar tombol Choose File berfungsi normal)*.
-4. Buka kartu **Update Firmware OTA (WiFi)** $\rightarrow$ pilih file `.bin` $\rightarrow$ klik **Upload & Update Firmware** (jangan matikan kontak motor selama ~30 detik sampai restart selesai).
+4. Buka kartu **Update Firmware OTA (WiFi)** → pilih file `.bin` → klik **Upload & Update Firmware**.
