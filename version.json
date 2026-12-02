@@ -1,0 +1,9 @@
+{
+  "version": "v2.3-OTA",
+  "filename": "motev_v2.3_theme_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.3_theme_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.3_theme_ota.bin",
+  "size": 1382736,
+  "notes_id": "Pilihan Tema Dark / Light / Auto 06:00-18:00, Bilingual ID/EN, Charging Screen + Anti-Regen, Pause Kabel FarDriver, Skala Ampere Dinamis",
+  "notes_en": "Dark / Light / Auto 06:00-18:00 Display Theme, Bilingual ID/EN, Charging Screen + 4-Layer Anti-Regen, FarDriver Cable Pause, Dynamic Ampere Scale"
+}
