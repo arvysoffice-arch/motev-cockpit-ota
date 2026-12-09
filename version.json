@@ -1,9 +1,9 @@
 {
-  "version": "v2.9-OTA",
-  "filename": "motev_v2.9_b1b2_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.9_b1b2_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.9_b1b2_ota.bin",
-  "size": 1539056,
-  "notes_id": "Ganti label pack baterai P1 dan P2 menjadi B1 dan B2 di seluruh layout Classic, Racing F1, dan Cyber HUD (Riding & Charging)",
-  "notes_en": "Renamed battery labels P1 and P2 to B1 and B2 across Classic, Racing F1, and Cyber HUD screens (Riding & Charging)"
+  "version": "v2.10-OTA",
+  "filename": "motev_v2.10_b3b4_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.10_b3b4_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.10_b3b4_ota.bin",
+  "size": 1539072,
+  "notes_id": "Ganti semua label pack baterai B1 dan B2 menjadi B3 dan B4 di seluruh tampilan Classic, Racing F1, dan Cyber HUD (Riding & Charging)",
+  "notes_en": "Renamed battery labels B1 and B2 to B3 and B4 across Classic, Racing F1, and Cyber HUD screens (Riding & Charging)"
 }
