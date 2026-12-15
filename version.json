@@ -1,9 +1,9 @@
 {
-  "version": "v2.13-OTA",
-  "filename": "motev_v2.13_sun_wifi_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.13_sun_wifi_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.13_sun_wifi_ota.bin",
-  "size": 1600352,
-  "notes_id": "Mode Auto tema LCD mengikuti jadwal Sunrise-Sunset lokasi (default Yogyakarta + pilihan kota Indonesia / Custom), serta fitur Scan WiFi Sekitar & Simpan hingga 5 Password WiFi untuk Cloud Update",
-  "notes_en": "Auto LCD theme follows local Sunrise-Sunset solar schedule (default Yogyakarta + Indonesian cities / Custom), plus Nearby WiFi Scanner & Multi-WiFi Password Memory (up to 5 networks)"
+  "version": "v2.14-OTA",
+  "filename": "motev_v2.14_wifi_scan_fix_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.14_wifi_scan_fix_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.14_wifi_scan_fix_ota.bin",
+  "size": 1601152,
+  "notes_id": "Perbaikan crash / force close saat Scan WiFi Sekitar (jeda BLE otomatis, pemindaian STA asinkron aman koeksistensi WiFi+BT, & reset pointer client BLE)",
+  "notes_en": "Fix UI force-close / crash during Nearby WiFi Scan (auto-pause BLE during scan, coexistence-safe async STA scan, & safe BLE client pointer cleanup)"
 }
