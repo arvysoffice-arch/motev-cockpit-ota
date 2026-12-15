@@ -1,9 +1,9 @@
 {
-  "version": "v2.14-OTA",
-  "filename": "motev_v2.14_wifi_scan_fix_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.14_wifi_scan_fix_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.14_wifi_scan_fix_ota.bin",
-  "size": 1601152,
-  "notes_id": "Perbaikan crash / force close saat Scan WiFi Sekitar (jeda BLE otomatis, pemindaian STA asinkron aman koeksistensi WiFi+BT, & reset pointer client BLE)",
-  "notes_en": "Fix UI force-close / crash during Nearby WiFi Scan (auto-pause BLE during scan, coexistence-safe async STA scan, & safe BLE client pointer cleanup)"
+  "version": "v2.15-OTA",
+  "filename": "motev_v2.15_wifi_connect_fix_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.15_wifi_connect_fix_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.15_wifi_connect_fix_ota.bin",
+  "size": 1601856,
+  "notes_id": "Perbaikan ESP32 restart saat konek WiFi setelah Scan WiFi: scan STA tidak lagi me-deinit/re-init BLE, safe BLE disconnect/deleteClient sebelum Cloud OTA, & auth hotspot lebih fleksibel",
+  "notes_en": "Fix ESP32 restart when connecting to WiFi after WiFi Scan: avoid BLE deinit/reinit during WiFi scan, wait-disconnect & delete BLE clients before Cloud OTA, and flexible hotspot auth"
 }
