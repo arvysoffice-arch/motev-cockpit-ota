@@ -2,18 +2,18 @@
 
 Repository rilis resmi biner firmware (`.bin`) untuk **MOTEV FarDriver + Dual JK-BMS Cockpit Display** (ESP32 + ST7789 284×76 + DS3231).
 
-## Latest Version: `v2.15-OTA`
+## Latest Version: `v2.16-OTA`
 - **Direct Firmware Download (`.bin`):**  
-  https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.15_wifi_connect_fix_ota.bin
+  https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.16_wifi_stable_ota.bin
 - **Version Manifest:** [`version.json`](version.json)
 
-### Release Notes (`v2.15-OTA`)
-- **Perbaikan ESP32 Restart Saat Konek WiFi Setelah Scan WiFi:**
-  - `processWifiScan()` tidak lagi memanggil `NimBLEDevice::deinit(true)` / re-`init()` di tengah sesi (memakai parameter scan default `0` agar aman koeksistensi BT+WiFi, sehingga BLE tetap utuh tanpa korup/re-init ulang).
-  - `stopBleEngine()` kini menunggu BLE client (`B3`/`B4`) putus tuntas dan memanggil `deleteClient()` sebelum `NimBLEDevice::deinit(true)`.
-  - `initBleEngine()` memeriksa status `NimBLEDevice::init()`, tidak me-reinit BLE saat `cloudState == "avail"`, serta melonggarkan `WiFi.setMinSecurity()` untuk hotspot HP / open WiFi.
+### Release Notes (`v2.16-OTA`)
+- **Scan WiFi + Konek Cloud OTA Stabil Tanpa Restart:**
+  - `processWifiScan()` menghentikan BLE bersih 1x (`stopBleEngine()` — wait-disconnect & `deleteClient` sebelum `deinit`) sebelum menyalakan `WIFI_AP_STA` + scan cepat (`80ms/ch`).
+  - BLE **tetap dimatikan sementara** selama sesi Scan WiFi / Cloud Check sehingga **tidak pernah me-reinit BLE di atas heap WiFi** dan `processCloudCheck()` langsung konek dengan sisa RAM maksimal. BLE otomatis dinyalakan lagi saat WiFi dimatikan (`stopWiFi()` / mode `WIFI_OFF`) atau setelah reboot OTA.
 
 ### Previous Releases
+- `v2.15-OTA`: `firmware/motev_v2.15_wifi_connect_fix_ota.bin`
 - `v2.14-OTA`: `firmware/motev_v2.14_wifi_scan_fix_ota.bin`
 - `v2.13-OTA`: `firmware/motev_v2.13_sun_wifi_ota.bin`
 - `v2.12-OTA`: `firmware/motev_v2.12_modern_ui_ota.bin`
@@ -32,7 +32,7 @@ Repository rilis resmi biner firmware (`.bin`) untuk **MOTEV FarDriver + Dual JK
 ### Cara 1 — Cloud Auto-Update (Mulai `v2.4-OTA` ke atas)
 1. Nyalakan kontak motor → hubungkan HP ke WiFi **`MOTEV-COCKPIT`** → buka **`http://192.168.4.1`** di Chrome.
 2. Pada kartu **Update Firmware OTA** (atau tab **Update**), pilih WiFi dari **WiFi Tersimpan** atau ketuk **📡 Scan WiFi Sekitar** lalu pilih jaringan & masukkan password (otomatis tersimpan untuk update berikutnya).
-3. Ketuk **🌐 Cek Update Online** → akan muncul **`v2.15-OTA`** → ketuk **⬇️ Download & Install Otomatis**.
+3. Ketuk **🌐 Cek Update Online** → akan muncul **`v2.16-OTA`** → ketuk **⬇️ Download & Install Otomatis**.
 
 ### Cara 2 — Manual Offline (`.bin`)
 1. Download file `.bin` terbaru dari link di atas ke folder Download HP.

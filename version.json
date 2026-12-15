@@ -1,9 +1,9 @@
 {
-  "version": "v2.15-OTA",
-  "filename": "motev_v2.15_wifi_connect_fix_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.15_wifi_connect_fix_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.15_wifi_connect_fix_ota.bin",
-  "size": 1601856,
-  "notes_id": "Perbaikan ESP32 restart saat konek WiFi setelah Scan WiFi: scan STA tidak lagi me-deinit/re-init BLE, safe BLE disconnect/deleteClient sebelum Cloud OTA, & auth hotspot lebih fleksibel",
-  "notes_en": "Fix ESP32 restart when connecting to WiFi after WiFi Scan: avoid BLE deinit/reinit during WiFi scan, wait-disconnect & delete BLE clients before Cloud OTA, and flexible hotspot auth"
+  "version": "v2.16-OTA",
+  "filename": "motev_v2.16_wifi_stable_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.16_wifi_stable_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.16_wifi_stable_ota.bin",
+  "size": 1601728,
+  "notes_id": "Scan WiFi + Konek Cloud OTA 100% stabil: BLE dihentikan bersih 1x sebelum Scan WiFi / Cloud Check dan tetap off hingga WiFi dimatikan atau reboot selesai",
+  "notes_en": "Stable WiFi Scan + Cloud Connect: BLE cleanly stops once before WiFi Scan / Cloud Check and stays off until WiFi turns off or OTA reboots"
 }
