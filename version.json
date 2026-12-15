@@ -1,9 +1,9 @@
 {
-  "version": "v2.12-OTA",
-  "filename": "motev_v2.12_modern_ui_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.12_modern_ui_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.12_modern_ui_ota.bin",
-  "size": 1558016,
-  "notes_id": "Web Portal HP modern ala aplikasi mobile dengan 4 Bottom Tab (Kokpit, Tampilan, Perangkat, Update), dashboard telemetri live B3/B4 & diagnosa ringkas",
-  "notes_en": "Modern mobile-style Web Portal with 4-Tab Bottom Navigation (Cockpit, Display, Devices, Update), live B3/B4 telemetry hero & diagnostics accordion"
+  "version": "v2.13-OTA",
+  "filename": "motev_v2.13_sun_wifi_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.13_sun_wifi_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.13_sun_wifi_ota.bin",
+  "size": 1600352,
+  "notes_id": "Mode Auto tema LCD mengikuti jadwal Sunrise-Sunset lokasi (default Yogyakarta + pilihan kota Indonesia / Custom), serta fitur Scan WiFi Sekitar & Simpan hingga 5 Password WiFi untuk Cloud Update",
+  "notes_en": "Auto LCD theme follows local Sunrise-Sunset solar schedule (default Yogyakarta + Indonesian cities / Custom), plus Nearby WiFi Scanner & Multi-WiFi Password Memory (up to 5 networks)"
 }

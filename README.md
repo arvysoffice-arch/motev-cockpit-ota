@@ -2,22 +2,22 @@
 
 Repository rilis resmi biner firmware (`.bin`) untuk **MOTEV FarDriver + Dual JK-BMS Cockpit Display** (ESP32 + ST7789 284×76 + DS3231).
 
-## Latest Version: `v2.12-OTA`
+## Latest Version: `v2.13-OTA`
 - **Direct Firmware Download (`.bin`):**  
-  https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.12_modern_ui_ota.bin
+  https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.13_sun_wifi_ota.bin
 - **Version Manifest:** [`version.json`](version.json)
 
-### Release Notes (`v2.12-OTA`)
-- **Web Portal UI/UX Modern (4 Bottom Tabs — 100% Offline Self-Contained):**
-  - **1. Kokpit (`Cockpit`):** *Hero Live Telemetry Card* real-time (Voltase, Arus, Daya kW, Peak/Total kWh, suhu Motor `60°C/80°C` & Controller, status kabel FarDriver + baterai `B3`/`B4`) serta tombol cepat **Reset Peak**, **Pause Kabel**, dan **Matikan WiFi**.
-  - **2. Tampilan (`Display`):** Pengelompokan khusus Mode Warna LCD (`Gelap`/`Terang`/`Auto`), Gaya Layar Berkendara (`Classic`/`Racing`/`Cyber`), Gaya Layar Charging, dan Skala Pita Ampere.
-  - **3. Perangkat (`Devices`):** Scan & pairing BLE JK-BMS `B3`/`B4`, kapasitas total 4-pack (`Ah`), sinkronisasi jam RTC DS3231, dan akordion diagnosa raw kabel UART.
-  - **4. Update:** Kartu status firmware `Dual-OTA`, **Cloud Auto-Update (GitHub)** dengan indikator dot notifikasi saat versi baru tersedia, dan **Update Manual `.bin`** lengkap dengan banner peringatan Captive Portal.
-- **Sticky Frosted Header & Bottom Bar + Bilingual Penuh (`ID`/`EN`):** Seluruh teks, deskripsi, placeholder, dan notifikasi mendukung Bahasa Indonesia & Inggris tanpa library eksternal.
-
----
+### Release Notes (`v2.13-OTA`)
+- **Tema Auto Mengikuti Sunrise–Sunset Lokasi (Offline via RTC DS3231):**
+  - Perhitungan astronomi matahari terbit & terbenam harian secara offline berdasarkan tanggal RTC DS3231 + koordinat lokasi.
+  - Default lokasi **Yogyakarta** (`-7.7956, 110.3695`, `UTC+7`), dapat diganti di Tab **Tampilan** (15 kota Indonesia WIB/WITA/WIT atau *Custom Koordinat*) dengan tampilan jadwal live `🌅 HH:MM • 🌇 HH:MM`.
+- **WiFi Scanner & Memori Password Multi-WiFi (Hingga 5 Jaringan):**
+  - Tombol **📡 Scan WiFi Sekitar** di Tab **Update** (`AP+STA`) menampilkan daftar hotspot terdekat beserta sinyal (RSSI) & ikon gembok.
+  - Memori NVS kini menyimpan hingga **5 WiFi & password** (MRU), ditampilkan sebagai chip siap klik (**⭐ WiFi Tersimpan**) dengan tombol hapus `✕`.
+  - Memperbaiki bug password yang sebelumnya tertimpa kosong saat cek update — untuk WiFi tersimpan, cukup klik chip lalu ketuk **Cek Update Online** tanpa ketik ulang password.
 
 ### Previous Releases
+- `v2.12-OTA`: `firmware/motev_v2.12_modern_ui_ota.bin`
 - `v2.11-OTA`: `firmware/motev_v2.11_temp_kwh_ota.bin`
 - `v2.10-OTA`: `firmware/motev_v2.10_b3b4_ota.bin`
 - `v2.9-OTA`: `firmware/motev_v2.9_b1b2_ota.bin`
@@ -32,8 +32,8 @@ Repository rilis resmi biner firmware (`.bin`) untuk **MOTEV FarDriver + Dual JK
 
 ### Cara 1 — Cloud Auto-Update (Mulai `v2.4-OTA` ke atas)
 1. Nyalakan kontak motor → hubungkan HP ke WiFi **`MOTEV-COCKPIT`** → buka **`http://192.168.4.1`** di Chrome.
-2. Pada kartu **Update Firmware OTA** (atau tab **Update**), isi **Nama Hotspot / WiFi** + **Password** (WiFi rumah atau Hotspot HP lain).
-3. Ketuk **🌐 Cek Update Online** → akan muncul **`v2.12-OTA`** → ketuk **⬇️ Download & Install Otomatis**.
+2. Pada kartu **Update Firmware OTA** (atau tab **Update**), pilih WiFi dari **WiFi Tersimpan** atau ketuk **📡 Scan WiFi Sekitar** lalu pilih jaringan & masukkan password (otomatis tersimpan untuk update berikutnya).
+3. Ketuk **🌐 Cek Update Online** → akan muncul **`v2.13-OTA`** → ketuk **⬇️ Download & Install Otomatis**.
 
 ### Cara 2 — Manual Offline (`.bin`)
 1. Download file `.bin` terbaru dari link di atas ke folder Download HP.
