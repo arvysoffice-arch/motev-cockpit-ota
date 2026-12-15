@@ -1,9 +1,9 @@
 {
-  "version": "v2.11-OTA",
-  "filename": "motev_v2.11_temp_kwh_ota.bin",
-  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.11_temp_kwh_ota.bin",
-  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.11_temp_kwh_ota.bin",
-  "size": 1539792,
-  "notes_id": "Ambang warna suhu motor 60-79C Kuning & >=80C Merah + penghitung total kWh sesi charging di layar Classic, Racing F1, dan Cyber HUD",
-  "notes_en": "Motor temp thresholds 60-79C Yellow & >=80C Red + charging session total kWh counter on Classic, Racing F1, and Cyber HUD screens"
+  "version": "v2.12-OTA",
+  "filename": "motev_v2.12_modern_ui_ota.bin",
+  "url": "https://raw.githubusercontent.com/arvysoffice-arch/motev-cockpit-ota/main/firmware/motev_v2.12_modern_ui_ota.bin",
+  "download_url": "https://github.com/arvysoffice-arch/motev-cockpit-ota/raw/main/firmware/motev_v2.12_modern_ui_ota.bin",
+  "size": 1558016,
+  "notes_id": "Web Portal HP modern ala aplikasi mobile dengan 4 Bottom Tab (Kokpit, Tampilan, Perangkat, Update), dashboard telemetri live B3/B4 & diagnosa ringkas",
+  "notes_en": "Modern mobile-style Web Portal with 4-Tab Bottom Navigation (Cockpit, Display, Devices, Update), live B3/B4 telemetry hero & diagnostics accordion"
 }
